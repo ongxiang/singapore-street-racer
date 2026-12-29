@@ -1,4 +1,4 @@
-# Singapore Street Racer
+# City Racer by Ong Xiang
 
 A lightweight, single-file arcade racing game set in a Singapore-inspired night cityscape.
 
