@@ -15,3 +15,5 @@ A GitHub Actions workflow publishes the site from the repository root. The inten
 https://ongxiang.github.io/singapore-street-racer/
 
 Enjoy the drive!
+
+Deployment workflow permissions updated.
